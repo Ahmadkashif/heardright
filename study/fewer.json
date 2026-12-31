@@ -1,0 +1,32 @@
+{
+ "1": {
+  "wer": 0.2517,
+  "marked 0.90 to 0.99": 0,
+  "of these right": 0.0
+ },
+ "2": {
+  "wer": 0.2285,
+  "marked 0.90 to 0.99": 729,
+  "of these right": 0.774
+ },
+ "3": {
+  "wer": 0.1644,
+  "marked 0.90 to 0.99": 5881,
+  "of these right": 0.88
+ },
+ "4": {
+  "wer": 0.1358,
+  "marked 0.90 to 0.99": 6915,
+  "of these right": 0.906
+ },
+ "5": {
+  "wer": 0.1237,
+  "marked 0.90 to 0.99": 7985,
+  "of these right": 0.922
+ },
+ "7": {
+  "wer": 0.1082,
+  "marked 0.90 to 0.99": 9009,
+  "of these right": 0.938
+ }
+}

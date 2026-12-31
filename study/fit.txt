@@ -1,0 +1,25 @@
+turn 0 {'dev-clean': 0.05154952016083147, 'dev-other': 0.10810266328216286} 320
+{'trusted votes': np.float64(4.43), 'plain votes': np.float64(0.6), 'nothing here': np.float64(-0.61), 'spelling support': np.float64(0.51), 'in the closest transcript': np.float64(0.54)} 33418
+turn 1 {'dev-clean': 0.051246064560179036, 'dev-other': 0.10794149643418349} 405
+{'trusted votes': np.float64(4.42), 'plain votes': np.float64(0.6), 'nothing here': np.float64(-0.61), 'spelling support': np.float64(0.51), 'in the closest transcript': np.float64(0.54)} 33418
+dev-clean 1324 ours 0.0512 votes only 0.0512 {'rover_result': 0.0583, 'rasa_result': 0.0682, 'hrrasa_result': 0.0681, 't5_result': 0.0465} first typist 0.1564
+   least sure 0.05 hold 0.482 of wrong places, up to chance 0.733
+   least sure 0.1 hold 0.685 of wrong places, up to chance 0.893
+   least sure 0.2 hold 0.837 of wrong places, up to chance 0.969
+   chance 0 0.5 479 right 0.376
+   chance 0.5 0.7 706 right 0.613
+   chance 0.7 0.9 1722 right 0.801
+   chance 0.9 0.99 7680 right 0.962
+   chance 0.99 1.01 17356 right 0.994
+   all agree and wrong 72 of 1308
+dev-other 1402 ours 0.1079 votes only 0.1079 {'rover_result': 0.1219, 'rasa_result': 0.132, 'hrrasa_result': 0.1319, 't5_result': 0.0989} first typist 0.2517
+   least sure 0.05 hold 0.317 of wrong places, up to chance 0.548
+   least sure 0.1 hold 0.524 of wrong places, up to chance 0.739
+   least sure 0.2 hold 0.757 of wrong places, up to chance 0.912
+   chance 0 0.5 1017 right 0.362
+   chance 0.5 0.7 1354 right 0.544
+   chance 0.7 0.9 2720 right 0.766
+   chance 0.9 0.99 8933 right 0.937
+   chance 0.99 1.01 13133 right 0.99
+   all agree and wrong 69 of 2600
+FIT = [4.421, 0.603, -0.609, 0.513, 0.542] 463

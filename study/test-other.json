@@ -1,0 +1,65 @@
+{
+ "part": "test-other",
+ "clips": 2939,
+ "words": 52343,
+ "versions": 20573,
+ "wer": {
+  "heardright": 0.1039,
+  "heardright, all typists equal": 0.1058,
+  "ROVER": 0.1164,
+  "RASA": 0.1406,
+  "HRRASA": 0.1405,
+  "T5, trained": 0.0974,
+  "one typist, on average": 0.2542,
+  "best typist of each clip, known only with the answer": 0.0746
+ },
+ "lead_over": {
+  "ROVER": [
+   0.0126,
+   0.0106,
+   0.0146
+  ],
+  "T5, trained": [
+   -0.0065,
+   -0.0091,
+   -0.0036
+  ]
+ },
+ "marks": {
+  "0.05": 0.322,
+  "0.1": 0.539,
+  "0.2": 0.759
+ },
+ "chance_bands": [
+  [
+   0,
+   0.5,
+   2015,
+   0.353
+  ],
+  [
+   0.5,
+   0.7,
+   2643,
+   0.547
+  ],
+  [
+   0.7,
+   0.9,
+   5519,
+   0.762
+  ],
+  [
+   0.9,
+   0.99,
+   18445,
+   0.939
+  ],
+  [
+   0.99,
+   1.01,
+   28542,
+   0.988
+  ]
+ ]
+}
